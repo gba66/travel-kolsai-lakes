@@ -5,22 +5,68 @@
   "country": "Kazakhstan",
   "summary": "The Kolsai Lakes are a chain of three mountain lakes stepped up a spruce-clad gorge in southeastern Kazakhstan - Kolsai Kolderi National Park, 161,045 hectares since 2007, some 280-320 km from Almaty and about 10 km from the Kyrgyz border. This guide tracks what is verifiable from the parks portal and the ministry order behind its fees, check date included.",
   "answer_first": "The Kolsai Lakes are three mountain lakes in Kolsai Kolderi National Park, southeastern Kazakhstan: Lower Saty at 1,818 m, middle Mynzhylky at 2,252 m and upper Sarybulak at 2,700-2,900 m, about 280-320 km and four hours by road from Almaty, with Saty village as the base. The lakes sit roughly 10 km from the Kyrgyz border, but foreigners need no border permit for the three lakes; entry runs on an MCI-indexed fee (865 tenge per person per day at the 2026 index), and the prime hiking window is July to September.",
-  "hero_image": null,
+  "hero_image": {
+    "src": "/images/kolsai-lakes/kolsai-lake-1600.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Turquoise alpine lake ringed by spruce forest and mountains in Kolsai Lakes National Park, Kazakhstan",
+    "credit": "Katariyakartikey",
+    "license": "CC0",
+    "origin": "licensed",
+    "focal_point": "50% 50%"
+  },
   "coordinates": null,
   "at_a_glance": [
-    { "label": "Park area", "value": "161,045 ha (since 2007)", "as_of": "2027-01-01" },
-    { "label": "Lake elevations", "value": "1,818 - 2,900 m" },
-    { "label": "Trail to middle lake", "value": "7.35 - 7.8 km" },
-    { "label": "Entry (2026)", "value": "865 KZT / person / day" }
+    {
+      "label": "Park area",
+      "value": "161,045 ha (since 2007)",
+      "as_of": "2027-01-01"
+    },
+    {
+      "label": "Lake elevations",
+      "value": "1,818 - 2,900 m"
+    },
+    {
+      "label": "Trail to middle lake",
+      "value": "7.35 - 7.8 km"
+    },
+    {
+      "label": "Entry (2026)",
+      "value": "865 KZT / person / day"
+    }
   ],
   "quick_facts": [
-    { "key": "region", "value": "Raiymbek district, Almaty Region, southeastern Kazakhstan - Kolsai gorge, about 10 km from the Kyrgyz border", "label": "Region" },
-    { "key": "gateway", "value": "Saty village is the base; about 280-320 km (around 4 hours) by road from Almaty", "label": "Gateway" },
-    { "key": "currency", "value": "Kazakhstani tenge (KZT)", "label": "Currency" },
-    { "key": "language", "value": "Kazakh and Russian; English limited outside the visitor trade", "label": "Language" },
-    { "key": "best_window", "value": "Middle-lake trail open April to October; July-September is the prime hiking window, and weather turns fast in any month", "label": "Best window" }
+    {
+      "key": "region",
+      "value": "Raiymbek district, Almaty Region, southeastern Kazakhstan - Kolsai gorge, about 10 km from the Kyrgyz border",
+      "label": "Region"
+    },
+    {
+      "key": "gateway",
+      "value": "Saty village is the base; about 280-320 km (around 4 hours) by road from Almaty",
+      "label": "Gateway"
+    },
+    {
+      "key": "currency",
+      "value": "Kazakhstani tenge (KZT)",
+      "label": "Currency"
+    },
+    {
+      "key": "language",
+      "value": "Kazakh and Russian; English limited outside the visitor trade",
+      "label": "Language"
+    },
+    {
+      "key": "best_window",
+      "value": "Middle-lake trail open April to October; July-September is the prime hiking window, and weather turns fast in any month",
+      "label": "Best window"
+    }
   ],
-  "vibe": { "crowd_level": "low", "heat_or_rain_risk": "moderate", "pace": "slow" },
+  "vibe": {
+    "crowd_level": "low",
+    "heat_or_rain_risk": "moderate",
+    "pace": "slow"
+  },
   "skip_if": "Skip the Kolsai Lakes if you need comfort infrastructure: the base is a mountain village and the experience is trails, guesthouses and rough road. Skip them if you expected a swim - swimming in the lakes is banned, fires and tents are restricted to designated sites, and the mountain weather can turn on any month of the year.",
   "regions": [
     {

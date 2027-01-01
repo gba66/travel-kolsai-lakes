@@ -1,20 +1,58 @@
-/* Theme pack A · editorial-mag — magazine-style destination guide.
- * L1 raw tokens ONLY here; components never import this file directly. */
+/* Theme pack A · editorial-mag — KOLSAI-LAKES EDITION (L1 raw values).
+ *
+ * Visual grammar adapted from the "Luxtrail" reference template in
+ * templates/_reference-scrape/gallery/index.html: palette, type pairing,
+ * proportion and card rhythm only. No source HTML, CSS, copy, brand words,
+ * logos or photography from the reference are carried over.
+ *
+ * Text/background pairs are chosen for WCAG AA (4.5:1 body, 3:1 large/UI);
+ * fact status colours always appear with a text label. */
 
-/* Activated by data-theme on <html> (set from theme.config in BaseLayout). */
 html[data-theme='editorial-mag'] {
-  --c-bg: #fbf9f4;
-  --c-surface: #f1ede3;
-  --c-sunken: #e6e0d2;
-  --c-ink: #23201a;
-  --c-ink-muted: #6b6557;
-  --c-ink-inverse: #fbf9f4;
-  --c-accent: #9a3b26;
-  --c-accent-contrast: #fbf9f4;
-  --c-accent-soft: rgba(154, 59, 38, 0.12);
-  --c-border: #d9d1bf;
-  --c-focus: #b3700f;
-  --f-display: 'Iowan Old Style', Georgia, serif;
-  --f-body: 'Public Sans', system-ui, sans-serif;
-  --r-card: 4px;
+  color-scheme: light;
+
+  --c-bg: #f7f0e7;
+  --c-surface: #efeef3;
+  --c-sunken: #e7e3dc;
+  --c-dark: #222c2b;
+  --c-ink-on-dark: #ffffff;
+  --c-ink-on-dark-muted: #cfd3d8;
+
+  --c-ink: #222c2b;
+  --c-ink-muted: #595e5c;
+  --c-ink-inverse: #ffffff;
+
+  --c-accent: #8c4a12;
+  --c-accent-deep: #182a2b;
+  --c-accent-contrast: #ffffff;
+  --c-accent-soft: rgba(217, 138, 43, 0.14);
+  --c-plum: #182a2b;
+  --c-plum-soft: rgba(217, 138, 43, 0.14);
+  --c-gold: #8c4a12;
+  --c-gold-bright: #cfd3d8;
+  --c-gold-soft: rgba(217, 138, 43, 0.14);
+
+  --c-border: #d8d0c4;
+  --c-border-strong: #b6aa99;
+  --c-focus: #8c4a12;
+
+  --c-status-verified: #23513c;
+  --c-status-verified-bg: #e6efe9;
+  --c-status-probable: #6a5316;
+  --c-status-probable-bg: #f3ecdc;
+  --c-status-conflicting: #842b24;
+  --c-status-conflicting-bg: #f5e4e1;
+
+  --f-display: 'Inter Tight', Arial, sans-serif;
+  --f-body: 'Inter Tight', Arial, sans-serif;
+
+  --r-card: 16px;
+  --r-frame: 99px;
+  --sh-card: none;
+  --sh-lift: 0 12px 30px -22px rgba(20, 20, 20, 0.28);
+  --sh-plate: none;
+}
+
+html[data-theme='editorial-mag'] body {
+  background-image: none;
 }
