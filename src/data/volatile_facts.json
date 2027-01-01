@@ -1,4 +1,6 @@
 {
-  "_note": "RESERVED CONTRACT — volatile atomic facts pulled from the unified D1 registry (NOT built yet; lands at city 3-5). Kept separate from facts.json: facts.json holds editorial narrative facts written by hand; volatile_facts.json is fully owned by sync (scripts/sync-d1.mjs overwrites it wholesale — that is safe because every entry here has exactly one source: the D1 registry). Until D1 exists this file stays EMPTY and check.mjs ignores it. Row shape mirrors the D1 volatile_facts table: { id, category: price|fee|schedule|hours, value_display, numeric_val?, currency?, source_url, verified_at, review_cycle_days, next_review_at }.",
-  "volatile_facts": []
+  "_note": "Volatile atomic facts (tickets, hours). Fee source: charyn.kz tariffs page (park-affiliated portal) citing Ministry Order No. 232 of 2 Oct 2024, appendix 16 for Kolsai Lakes, converted at the 2026 MCI of 4,325 KZT. MCI resets each January (Tengrinews: new MCI from 1 Jan 2026), so the fee must be re-checked every year. Cross-checked by kaindylake.com ('0.2 MCI a day ... In 2026 that is 865 tenge'). Row shape: { id, category: price|fee|schedule|hours, value_display, source_url, verified_at, review_cycle_days, next_review_at }.",
+  "volatile_facts": [
+    { "id": "v-kolsai-fee", "label": "Kolsai Lakes entry fee (per person per day)", "category": "fee", "value_display": "0.2 MCI = 865 KZT per person per day at the 2026 MCI (4,325 KZT); passenger car 3,027.5 KZT - Ministry Order No. 232 (2 Oct 2024), appendix 16", "source_url": "https://charyn.kz/eng/national-parks/tariffs", "verified_at": "2027-01-01", "review_cycle_days": 180, "next_review_at": "2027-06-30" }
+  ]
 }

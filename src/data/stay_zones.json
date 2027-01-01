@@ -1,4 +1,41 @@
 {
-  "_note": "Stay decision layer 1: compare zones BEFORE individual properties (distance, transport, tradeoffs). Empty `zones` hides the whole layer — no fake comparisons. Every zone carries a fact status + source (images, if any, follow the IMAGE CONTRACT).",
-  "zones": []
+  "_note": "Stay decision layer 1: compare zones BEFORE individual properties (distance, transport, tradeoffs). Zone claims kept to what the park portal supports (Saty village base, 90 guesthouses + 30 hotels by 2023, designated campsites only, Almaty road distance). No individual properties listed - no merchant clues, no invented hotels.",
+  "zones": [
+    {
+      "id": "saty-village",
+      "name": "Saty village (in the park)",
+      "summary": "The base village itself: by 2023 some 90 guesthouses and 30 hotels - a village that doubled its beds since 2019. Everything here is walking distance to trailheads, and the guesthouse hosts arrange rides into the gorge.",
+      "distance_to_center": "You are in it - trailheads are minutes away by car",
+      "transport": "Local rides and 4x4s from the village",
+      "best_for": "Hikers who want early trail starts and village guesthouse life",
+      "tradeoffs": "Village-level comfort only; book ahead in the July-September window",
+      "status": "verified",
+      "source_url": "https://charyn.kz/eng/national-parks/kolsai",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "designated-campsites",
+      "name": "Designated campsites (inside the gorge)",
+      "summary": "The only legal way to sleep near the lakes themselves: fires and tents are restricted to designated sites. Wake up beside the spruce slopes and walk the gorge before the day trippers arrive.",
+      "distance_to_center": "A hike up the gorge from the trailhead",
+      "transport": "On foot; carry gear in",
+      "best_for": "Self-sufficient trekkers who want the dawn hours on the lakes",
+      "tradeoffs": "No services - water, warmth and waste are all your problem",
+      "status": "verified",
+      "source_url": "https://charyn.kz/eng/national-parks/kolsai",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "almaty-base",
+      "name": "Almaty as a day-trip base",
+      "summary": "Some 280-320 km and about four hours away, Almaty can anchor the trip: out and back in a very long day, with the city's hotels and restaurants - at the cost of losing the mountain mornings.",
+      "distance_to_center": "Around four hours by road each way",
+      "transport": "Car or transfer both ways",
+      "best_for": "Travellers with limited time who want city comfort at night",
+      "tradeoffs": "A four-hour road each way eats the day, and mountain weather can close the plan",
+      "status": "verified",
+      "source_url": "https://charyn.kz/eng/national-parks/kolsai",
+      "checked_on": "2027-01-01"
+    }
+  ]
 }

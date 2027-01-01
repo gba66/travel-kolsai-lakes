@@ -1,4 +1,14 @@
 {
-  "_note": "Internal links registry. `target` is validated at build time by scripts/check.mjs against the built route manifest — a link to a page that does not exist FAILS the build. Leave empty for a blank skeleton; empty array renders nothing.",
-  "links": []
+  "_note": "Internal links registry. `target` is validated at build time by scripts/check.mjs against the built route manifest — a link to a page that does not exist FAILS the build. A target equal to the entry's page is dropped at render and fails gate 15.",
+  "links": [
+    { "anchor": "Kolsai: the gorge and its three lakes", "target": "/destinations/kolsai-gorge-lakes/", "source": "/" },
+    { "anchor": "Saty village: the gateway", "target": "/destinations/saty-gateway/", "source": "/" },
+    { "anchor": "Where to stay: village, campsites or Almaty", "target": "/where-to-stay/", "source": "/" },
+    { "anchor": "Three lakes, one trail: fees, rules and seasons verified", "target": "/guides/kolsai-lakes-guide/", "source": "/" },
+    { "anchor": "Back to the Kolsai Lakes guide", "target": "/", "source": "/destinations/kolsai-gorge-lakes/" },
+    { "anchor": "Back to the Kolsai Lakes guide", "target": "/", "source": "/destinations/saty-gateway/" },
+    { "anchor": "Kolsai stay zones compared", "target": "/where-to-stay/", "source": "/destinations/kolsai-gorge-lakes/" },
+    { "anchor": "The Kolsai Lakes guide", "target": "/guides/kolsai-lakes-guide/", "source": "/destinations/kolsai-gorge-lakes/" },
+    { "anchor": "Back to the Kolsai Lakes guide", "target": "/", "source": "/where-to-stay/" }
+  ]
 }
