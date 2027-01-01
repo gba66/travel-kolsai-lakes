@@ -40,11 +40,6 @@ const utility = destination.utility as {
 
 const latestGuides = await getCollection('guides', ({ data }) => !data.draft);
 
-const hero = theme.overrides.hero;
-const isEditorial = hero === 'editorial';
-const isCompact = hero === 'compact';
-const isIndex = hero === 'index';
-
 // Entity disambiguation: quick_facts double-written as the visible second-screen
 // <dl> AND as TouristDestination JSON-LD (additionalProperty / geo / containedInPlace).
 const quickFacts = ((destination.quick_facts ?? []) as QuickFact[]).filter((f) => f.value && f.value.trim());
@@ -78,7 +73,6 @@ const graph = [
 // it doubles as the og:image (hero/OG same-source rule).
 const heroImage = destination.hero_image;
 const focal = heroImage?.focal_point ?? '50% 50%';
-const heroPlate = Boolean(heroImage);
 const regions = (destination.regions ?? []) as { slug: string; name: string; summary: string }[];
 const regionImages: Record<string, { src: string; alt: string; width: number; height: number; credit: string; license: string; focal_point: string }> = {};
 ---
@@ -90,26 +84,61 @@ const regionImages: Record<string, { src: string; alt: string; width: number; he
   image={heroImage?.src ?? null}
   graph={graph}
 >
-  <section class:list={['hero', { 'hero--plate': heroPlate, 'hero--compact': isCompact && !heroPlate, 'hero--index': isIndex && !heroPlate, 'hero--editorial': isEditorial && !heroPlate }]}>
+  <section class="lx-hero" aria-label={`${destination.name} introduction`}>
     {heroImage && (
-      <figure class="hero__figure">
+      <figure class="lx-hero__media">
         <img
-          class="hero__image"
           src={heroImage.src}
           alt={heroImage.alt || destination.name}
           width={heroImage.width}
           height={heroImage.height}
           fetchpriority="high"
-          style={`aspect-ratio: ${heroImage.width} / ${heroImage.height}; object-position: ${focal};`}
+          style={`object-position: ${focal};`}
         />
-        <figcaption class="hero__credit">{heroImage.credit} · {heroImage.license}</figcaption>
+        <figcaption class="lx-hero__credit">{heroImage.credit} · {heroImage.license}</figcaption>
       </figure>
     )}
-    <div class="hero__text">
-      <p class="hero__kicker">{destination.country}</p>
-      <h1>{destination.name || site.name}</h1>
-      {destination.summary && <p class="hero__summary">{destination.summary}</p>}
+    <div class="lx-hero__wash" aria-hidden="true"></div>
+
+    <div class="lx-hero__grid">
+      <div class="lx-hero__copy">
+        <p class="lx-script">{destination.country} · mountain-lake trail guide</p>
+        <h1>{destination.name || site.name}</h1>
+        {destination.summary && <p class="lx-hero__summary">{destination.summary}</p>}
+        <div class="lx-hero__actions">
+          <a class="lx-button lx-button--clay" href="/guides/">
+            <span>Read the trail guides</span>
+            <span class="lx-button__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="lx-button lx-button--ghost" href="/getting-here/">Getting here</a>
+        </div>
+      </div>
+
+      {(destination.at_a_glance ?? []).length > 0 && (
+        <aside class="lx-trail-card" aria-label="Kolsai at a glance">
+          <div class="lx-trail-card__top">
+            <p class="lx-trail-card__eyebrow">Trail log</p>
+            <span class="lx-trail-card__badge">Verified facts</span>
+          </div>
+          <dl class="lx-trail-card__facts">
+            {destination.at_a_glance.map((fact) => (
+              <div class="lx-trail-card__row">
+                <dt>{fact.label}</dt>
+                <dd>{fact.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <a class="lx-button lx-button--clay lx-button--block" href="/when-to-visit/">
+            <span>Find the hiking window</span>
+            <span class="lx-button__arrow" aria-hidden="true">→</span>
+          </a>
+        </aside>
+      )}
     </div>
+
+    <svg class="lx-hero__edge" viewBox="0 0 1440 92" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,54 C96,28 176,70 286,45 C402,18 492,66 612,42 C742,16 824,68 956,43 C1082,19 1170,61 1288,39 C1352,27 1404,30 1440,22 L1440,92 L0,92 Z"></path>
+    </svg>
   </section>
 
   {sections.map((section) => {

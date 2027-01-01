@@ -26,7 +26,7 @@ export const theme: ThemeConfig = {
   overrides: {
     hero: 'editorial',
     cardStyle: 'a',
-    // Empty => archetype-driven order (lib/sections.ts). Fill to override per site.
-    sectionOrder: [],
+    // The four glance facts live in the Luxtrail-style trail card.
+    sectionOrder: ['answer', 'quick-facts', 'destination', 'collections', 'featured', 'utility', 'stay', 'latest', 'subscribe'],
   },
 };
