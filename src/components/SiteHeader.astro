@@ -67,18 +67,16 @@ const shortName = site.name.replace(/\s+Guide$/i, '');
   const label = document.querySelector<HTMLElement>('[data-lx-menu-label]');
 
   if (header && header.classList.contains('lx-header--overlay')) {
-    let ticking = false;
     const update = () => {
       header.classList.toggle('is-scrolled', window.scrollY > 28);
-      ticking = false;
     };
-    window.addEventListener('scroll', () => {
-      if (!ticking) {
-        window.requestAnimationFrame(update);
-        ticking = true;
-      }
-    }, { passive: true });
+
     update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    window.addEventListener('load', update);
+    window.addEventListener('pageshow', update);
+    document.addEventListener('scroll', update, { passive: true, capture: true });
   }
 
   if (button && nav) {
